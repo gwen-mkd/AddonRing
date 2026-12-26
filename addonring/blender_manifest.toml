@@ -1,0 +1,27 @@
+# Blender extension manifest (required format since Blender 4.2).
+# This is the ONLY place where the targeted Blender version is written
+# (shared rule "version in one place"); there is no bl_info in the code.
+schema_version = "1.0.0"
+
+id = "addonring"
+version = "0.13.7"
+name = "AddonRing"
+tagline = "One plugin to rule them all"
+maintainer = "blender_dev"
+type = "add-on"
+
+blender_version_min = "5.2.0"
+# No blender_version_max: Blender refuses to load an extension
+# past its maximum, and the hub must follow every new Blender.
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 gwen-mkd",
+]
+
+# Blender shows these reasons to the user before enabling the extension.
+[permissions]
+files = "Read add-ons and the plugin hub, update Blender files"
+network = "Blender releases (blender.org), Superhive purchases, downloads"

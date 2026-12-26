@@ -1,0 +1,9 @@
+.env*
+*.key
+*.token
+cookies.json
+userpref.blend
+portable/
+*.zip
+__pycache__/
+*.pyc
